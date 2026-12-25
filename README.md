@@ -1,5 +1,7 @@
 # 📄 RAG-Powered Research Paper Evaluator — Automated Conference Paper Grading
 
+Set `PAPER_DATASET` to a local reference folder and `PAPER_PATH` to the paper to classify. Defaults are `./dataset` and `paper.pdf`. Supply your own permitted research material.
+
 > **Finalist, KDSH 2025 Hackathon** · Built a multi-agent RAG pipeline that auto-evaluates academic research papers for conference publishability using the Pathway streaming framework and LLMs.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white)
